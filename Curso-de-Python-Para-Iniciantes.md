@@ -1,5 +1,7 @@
 # **Sejam bem vindos!!**
 
+***
+
 Esse curso tem o objetivo de fornecer aos estudantes as ferramentas necessárias para iniciar a utilização de uma linguagem de programação, mais especificamente o Python.
 
 # Linguagem Python
@@ -59,4 +61,8 @@ Primeiramente devemos criar uma ambiente de trabalho, onde nossos scripts em Pyt
 * Agora devemos renomear a pasta com o nome aula01.pynb.
 
 ![image](https://github.com/user-attachments/assets/a632921a-dc8f-4a14-b2e9-fcd42eae33d0)
+
+
+***
+
 
